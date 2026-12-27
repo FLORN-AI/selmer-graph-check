@@ -43,3 +43,7 @@ A researcher proposed testing the invertibility of $I+L$. FLORN identified the p
 * [Kane, Section 4](https://cseweb.ucsd.edu/~dakane/selmer.pdf#page=18) and [Brown et al.](https://www.math.clemson.edu/~kevja/PAPERS/SelmerGroupsEvenGraphs2004REU.pdf) provide background on twists and the graph approach.
 
 Corrections are welcome at contact@florn.ai. Please include the step in question or a prime tuple and the result obtained.
+
+## License and citation
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the notes, data and programs, including for commercial use, with attribution. Please cite: FLORN (2026). *A graph formula for a restricted family of quadratic twists.* H INNOV LLC. https://florn.ai/results/selmer
